@@ -1,0 +1,37 @@
+
+{
+  "product": "VORTEX Budurasmala",
+  "manifest_version": 1,
+  "led_count": 114,
+  "bytes_per_frame": 342,
+  "patterns": [
+    {
+      "name": "Pattern 02",
+      "file": "pattern02.bin",
+      "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern02.bin",
+      "size_bytes": 8208,
+      "frames": 24
+    },
+    {
+      "name": "Pattern 03",
+      "file": "pattern03.bin",
+      "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern03.bin",
+      "size_bytes": 10260,
+      "frames": 30
+    },
+    {
+      "name": "Pattern 04",
+      "file": "pattern04.bin",
+      "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern04.bin",
+      "size_bytes": 6156,
+      "frames": 18
+    },
+    {
+      "name": "Pattern 05",
+      "file": "pattern05.bin",
+      "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern05.bin",
+      "size_bytes": 4446,
+      "frames": 13
+    }
+  ]
+}
