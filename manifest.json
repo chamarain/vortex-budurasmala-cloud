@@ -1,37 +1,58 @@
-
 {
   "product": "VORTEX Budurasmala",
-  "manifest_version": 1,
-  "led_count": 114,
-  "bytes_per_frame": 342,
+  "manifest_version": 2,
+  "hardware": {
+    "board": "Wemos D1 Mini ESP8266",
+    "led_count": 114,
+    "bytes_per_frame": 342
+  },
   "patterns": [
     {
+      "id": "pattern02",
       "name": "Pattern 02",
       "file": "pattern02.bin",
+      "install_as": "cloud_pattern02.bin",
       "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern02.bin",
       "size_bytes": 8208,
-      "frames": 24
+      "frames": 24,
+      "sha256": "0e3fc481bec380666bb4494e6e7ab5f4494df181c27986017e7d91868d1190e0"
     },
     {
+      "id": "pattern03",
       "name": "Pattern 03",
       "file": "pattern03.bin",
+      "install_as": "cloud_pattern03.bin",
       "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern03.bin",
       "size_bytes": 10260,
-      "frames": 30
+      "frames": 30,
+      "sha256": "0add82e47b5e272c9cb98a643367fa2edd90a15d7e6ca3459669cbd8326f29be"
     },
     {
+      "id": "pattern04",
       "name": "Pattern 04",
       "file": "pattern04.bin",
+      "install_as": "cloud_pattern04.bin",
       "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern04.bin",
       "size_bytes": 6156,
-      "frames": 18
+      "frames": 18,
+      "sha256": "1f267d746bf667451d2134afda550967b1e3ca718e538c8b2ac54f88bbb9965f"
     },
     {
+      "id": "pattern05",
       "name": "Pattern 05",
       "file": "pattern05.bin",
+      "install_as": "cloud_pattern05.bin",
       "url": "https://raw.githubusercontent.com/chamarain/vortex-budurasmala-cloud/main/patterns/pattern05.bin",
       "size_bytes": 4446,
-      "frames": 13
+      "frames": 13,
+      "sha256": "3bc443bbd474aa77a4321e01766ff363ede0f8d6e47fe1082e08871498b631fb"
     }
-  ]
+  ],
+  "firmware": {
+    "enabled": false,
+    "latest_version": "",
+    "url": "",
+    "size_bytes": 0,
+    "sha256": ""
+  }
 }
